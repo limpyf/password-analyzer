@@ -6,6 +6,16 @@ A CLI utility for assessing password strength based on entropy and checking agai
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Code Style](https://img.shields.io/badge/code%20style-black-black.svg)
 
+## 📸 Demo
+### Weak Password
+![Weak](assets/weak.png)
+
+### Moderate Password
+![Moderate](assets/moderate.png)
+
+### Strong Password
+![Strong](assets/strong.png)
+
 ## 🚀 Features
 
 - **Entropy Analysis**: Calculates bit complexity of the password.
@@ -19,3 +29,4 @@ A CLI utility for assessing password strength based on entropy and checking agai
 ```bash
 git clone https://github.com/YOUR_USERNAME/pwd-analyzer.git
 cd pwd-analyzer
+```
