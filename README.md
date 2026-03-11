@@ -27,6 +27,6 @@ A CLI utility for assessing password strength based on entropy and checking agai
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/pwd-analyzer.git
+git clone https://github.com/limpyf/pwd-analyzer.git
 cd pwd-analyzer
 ```
