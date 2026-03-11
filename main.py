@@ -9,8 +9,6 @@ import getpass
 from rich.console import Console
 from rich.panel import Panel
 from rich.progress import Progress, BarColumn, TextColumn
-from rich.bar import Bar
-from rich import print as rprint
 
 console = Console()
 
@@ -34,6 +32,7 @@ COMMON_PASSWORDS_HASHES = {
 }
 
 def calculate_entropy(password: str) -> float:
+    """Calculate password entropy (bits)."""
     size = 0
     if re.search(r"[a-z]", password):
         size += 26
@@ -52,10 +51,12 @@ def calculate_entropy(password: str) -> float:
     return round(entropy, 2)
 
 def check_leaks(password: str) -> bool:
+    """Check password against local hash database."""
     pwd_hash = hashlib.sha1(password.encode()).hexdigest()
     return pwd_hash in COMMON_PASSWORDS_HASHES
 
 def analyze_password(password: str):
+    """Main analysis logic."""
     score = 0
     feedback = []
 
