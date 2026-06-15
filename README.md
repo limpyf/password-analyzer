@@ -3,7 +3,6 @@
 A CLI utility for assessing password strength based on entropy and checking against a database of common leaks.
 
 ![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Code Style](https://img.shields.io/badge/code%20style-black-black.svg)
 
 ## 📸 Demo
